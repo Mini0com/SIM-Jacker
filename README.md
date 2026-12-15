@@ -57,5 +57,7 @@ https://www.youtube.com/watch?v=bjJXB9Z5Ddw
 **Telegram:** Mini0com
 
 **Email:** mini0com.x@gmail.com
+![image alt](https://github.com/Mini0com/SIM-Jacker/blob/6a4ea2da2d1c5cde13c855e08ca2650f10426632/Screenshot%20from%202026-12-15%2019-59-45.jpg)
+![image alt](https://github.com/Mini0com/SIM-Jacker/blob/6a4ea2da2d1c5cde13c855e08ca2650f10426632/Screenshot%20from%202026-12-10%2012-13-44(1).jpg)
 ![image alt](https://github.com/Mini0com/SIM-Jacker/blob/a5df308ab0473d8e132b1db537c09dc425a22d91/Screenshot%20from%202025-07-09%2022-18-54.png)
 ![image alt](https://github.com/Mini0com/SIM-Jacker/blob/a5df308ab0473d8e132b1db537c09dc425a22d91/Screenshot%20from%202025-07-09%2022-19-42.png)
