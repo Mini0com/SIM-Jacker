@@ -44,11 +44,11 @@ One of the most significant characteristics of SIMJacker is its ability to perfo
 
 ### Video Demonstrations
 
-**SIMJacker – Original Proof of Concept (POC)**
+**SIMJacker – First Video(POC)**
 
 https://www.youtube.com/watch?v=IpgypEw1bkw&t=2s
 
-**SIMJacker – S@T Provide Location Information & STK Demonstration**
+**SIMJacker – S@T Provide Location Information & STK Demonstration (POC)**
 
 https://www.youtube.com/watch?v=bjJXB9Z5Ddw
 
